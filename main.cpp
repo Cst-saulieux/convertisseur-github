@@ -1,5 +1,6 @@
 #include <iostream>
 #include "menu.h"
+#include "distance.h"
 // [includes]
 int main()
 {
@@ -17,6 +18,10 @@ int main()
             break;
         switch (choix)
         {
+
+        case 2:
+            std::cout << valeur << " km = " << km_vers_miles(valeur) << " miles\n";
+            break;
         // [conversions]
         default:
             std::cout << "Conversion pas encore disponible\n";
