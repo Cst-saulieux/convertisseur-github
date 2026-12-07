@@ -1,5 +1,6 @@
 #include <iostream>
 #include "menu.h"
+#include "temperature.h"
 // [includes]
 int main()
 {
@@ -17,6 +18,9 @@ int main()
             break;
         switch (choix)
         {
+            case 1:
+                std::cout << valeur << " °C = " << celsius_vers_fahrenheit(valeur) << "°F\n";
+                break;
         // [conversions]
         default:
             std::cout << "Conversion pas encore disponible\n";

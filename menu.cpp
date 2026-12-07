@@ -4,6 +4,7 @@ int menu()
 {
 int choix = 0;
 std::cout << "\n=== Convertisseur ===\n";
+std::cout << "1. Celsius -> Fahrenheit\n";
 // [menu]
 std::cout << "0. Quitter\n";
 std::cout << "Votre choix : ";
